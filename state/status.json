@@ -1,97 +1,97 @@
 {
  "arXiv Robotik in der Fertigung": {
   "ok": true,
-  "neu": 0,
-  "stand": "2026-11-29"
+  "neu": 8,
+  "stand": "2026-11-30"
  },
  "arXiv Industrial AI": {
   "ok": true,
-  "neu": 0,
-  "stand": "2026-11-29"
+  "neu": 4,
+  "stand": "2026-11-30"
  },
  "arXiv Robot Foundation Models": {
   "ok": true,
-  "neu": 0,
-  "stand": "2026-11-29"
+  "neu": 25,
+  "stand": "2026-11-30"
  },
  "Fraunhofer Robotik und Produktion": {
   "ok": true,
-  "neu": 2,
-  "stand": "2026-11-29"
+  "neu": 4,
+  "stand": "2026-11-30"
  },
  "Forschung DACH (TUM, JKU, Profactor, KIT)": {
   "ok": true,
-  "neu": 1,
-  "stand": "2026-11-29"
+  "neu": 3,
+  "stand": "2026-11-30"
  },
  "The Robot Report": {
   "ok": true,
   "neu": 0,
-  "stand": "2026-11-29"
+  "stand": "2026-11-30"
  },
  "TechCrunch Robotics": {
   "ok": true,
   "neu": 0,
-  "stand": "2026-11-29"
+  "stand": "2026-11-30"
  },
  "IEEE Spectrum Robotics": {
   "ok": true,
   "neu": 0,
-  "stand": "2026-11-29"
+  "stand": "2026-11-30"
  },
  "Start-up Finanzierungen Robotik/Physical AI": {
   "ok": true,
   "neu": 0,
-  "stand": "2026-11-29"
+  "stand": "2026-11-30"
  },
  "Start-ups DACH Automatisierung": {
   "ok": true,
   "neu": 0,
-  "stand": "2026-11-29"
+  "stand": "2026-11-30"
  },
  "McKinsey Operations": {
   "ok": true,
   "neu": 0,
-  "stand": "2026-11-29"
+  "stand": "2026-11-30"
  },
  "BCG Operations": {
   "ok": true,
   "neu": 0,
-  "stand": "2026-11-29"
+  "stand": "2026-11-30"
  },
  "Roland Berger Operations": {
   "ok": true,
-  "neu": 5,
-  "stand": "2026-11-29"
+  "neu": 1,
+  "stand": "2026-11-30"
  },
  "Deloitte und Accenture Smart Factory": {
   "ok": true,
   "neu": 0,
-  "stand": "2026-11-29"
+  "stand": "2026-11-30"
  },
  "Porsche Consulting, MHP, UNITY": {
   "ok": true,
-  "neu": 0,
-  "stand": "2026-11-29"
+  "neu": 1,
+  "stand": "2026-11-30"
  },
  "Maschinenverordnung und AI Act": {
   "ok": true,
   "neu": 1,
-  "stand": "2026-11-29"
+  "stand": "2026-11-30"
  },
  "Förderungen Österreich": {
-  "ok": false,
-  "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28FFG%20OR%20%22aws%22%20OR%20%22Austria%20Wirtschaftsservice%22%29%20F%C3%B6",
-  "stand": "2026-11-29"
+  "ok": true,
+  "neu": 0,
+  "stand": "2026-11-30"
  },
  "Automatisierung Mittelstand DACH": {
-  "ok": false,
-  "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Mittelstand%20Automatisierung%20Robotik%20Fachkr%C3%A4ftemangel%20Fertigung%20",
-  "stand": "2026-11-29"
+  "ok": true,
+  "neu": 0,
+  "stand": "2026-11-30"
  },
  "Industrie Oberösterreich und Bayern": {
   "ok": true,
   "neu": 0,
-  "stand": "2026-11-29"
+  "stand": "2026-11-30"
  }
 }
