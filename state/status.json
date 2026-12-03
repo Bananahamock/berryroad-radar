@@ -1,97 +1,97 @@
 {
  "arXiv Robotik in der Fertigung": {
-  "ok": false,
-  "fehler": "403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?search_query=cat%3Acs.RO+AND+%28abs%3Amanufacturing+OR+abs%3Aindustrial+OR+abs%3Aassembl",
-  "stand": "2026-12-01"
+  "ok": true,
+  "neu": 18,
+  "stand": "2026-12-03"
  },
  "arXiv Industrial AI": {
-  "ok": false,
-  "fehler": "403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?search_query=%28cat%3Acs.AI+OR+cat%3Acs.LG+OR+cat%3Aeess.SY%29+AND+%28abs%3A%22smart+man",
-  "stand": "2026-12-01"
+  "ok": true,
+  "neu": 8,
+  "stand": "2026-12-03"
  },
  "arXiv Robot Foundation Models": {
-  "ok": false,
-  "fehler": "403 Client Error: Forbidden for url: https://export.arxiv.org/api/query?search_query=cat%3Acs.RO+AND+%28abs%3A%22foundation+model%22+OR+abs%3A%22vision-language",
-  "stand": "2026-12-01"
+  "ok": true,
+  "neu": 25,
+  "stand": "2026-12-03"
  },
  "Fraunhofer Robotik und Produktion": {
   "ok": true,
-  "neu": 4,
-  "stand": "2026-12-01"
+  "neu": 1,
+  "stand": "2026-12-03"
  },
  "Forschung DACH (TUM, JKU, Profactor, KIT)": {
   "ok": true,
   "neu": 3,
-  "stand": "2026-12-01"
+  "stand": "2026-12-03"
  },
  "The Robot Report": {
   "ok": true,
-  "neu": 7,
-  "stand": "2026-12-01"
+  "neu": 3,
+  "stand": "2026-12-03"
  },
  "TechCrunch Robotics": {
   "ok": true,
-  "neu": 1,
-  "stand": "2026-12-01"
+  "neu": 0,
+  "stand": "2026-12-03"
  },
  "IEEE Spectrum Robotics": {
   "ok": true,
   "neu": 0,
-  "stand": "2026-12-01"
+  "stand": "2026-12-03"
  },
  "Start-up Finanzierungen Robotik/Physical AI": {
   "ok": true,
   "neu": 0,
-  "stand": "2026-12-01"
+  "stand": "2026-12-03"
  },
  "Start-ups DACH Automatisierung": {
   "ok": true,
   "neu": 0,
-  "stand": "2026-12-01"
+  "stand": "2026-12-03"
  },
  "McKinsey Operations": {
-  "ok": false,
-  "fehler": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Amckinsey.com%20%28manufacturing%20OR%20automation%20OR%20%22industrial%",
-  "stand": "2026-12-01"
+  "ok": true,
+  "neu": 0,
+  "stand": "2026-12-03"
  },
  "BCG Operations": {
   "ok": true,
   "neu": 0,
-  "stand": "2026-12-01"
+  "stand": "2026-12-03"
  },
  "Roland Berger Operations": {
   "ok": true,
-  "neu": 7,
-  "stand": "2026-12-01"
+  "neu": 4,
+  "stand": "2026-12-03"
  },
  "Deloitte und Accenture Smart Factory": {
   "ok": true,
-  "neu": 2,
-  "stand": "2026-12-01"
+  "neu": 0,
+  "stand": "2026-12-03"
  },
  "Porsche Consulting, MHP, UNITY": {
   "ok": true,
-  "neu": 2,
-  "stand": "2026-12-01"
+  "neu": 3,
+  "stand": "2026-12-03"
  },
  "Maschinenverordnung und AI Act": {
   "ok": true,
   "neu": 1,
-  "stand": "2026-12-01"
+  "stand": "2026-12-03"
  },
  "Förderungen Österreich": {
   "ok": true,
-  "neu": 2,
-  "stand": "2026-12-01"
+  "neu": 3,
+  "stand": "2026-12-03"
  },
  "Automatisierung Mittelstand DACH": {
   "ok": true,
   "neu": 0,
-  "stand": "2026-12-01"
+  "stand": "2026-12-03"
  },
  "Industrie Oberösterreich und Bayern": {
   "ok": true,
-  "neu": 0,
-  "stand": "2026-12-01"
+  "neu": 1,
+  "stand": "2026-12-03"
  }
 }
