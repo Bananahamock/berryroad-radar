@@ -1,97 +1,97 @@
 {
  "arXiv Robotik in der Fertigung": {
   "ok": true,
-  "neu": 0,
-  "stand": "2026-12-13"
+  "neu": 4,
+  "stand": "2026-12-14"
  },
  "arXiv Industrial AI": {
   "ok": true,
   "neu": 0,
-  "stand": "2026-12-13"
+  "stand": "2026-12-14"
  },
  "arXiv Robot Foundation Models": {
   "ok": true,
-  "neu": 0,
-  "stand": "2026-12-13"
+  "neu": 5,
+  "stand": "2026-12-14"
  },
  "Fraunhofer Robotik und Produktion": {
-  "ok": false,
-  "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Afraunhofer.de%20%28Robotik%20OR%20Automatisierung%20OR%20Produktion%2",
-  "stand": "2026-12-13"
+  "ok": true,
+  "neu": 6,
+  "stand": "2026-12-14"
  },
  "Forschung DACH (TUM, JKU, Profactor, KIT)": {
-  "ok": false,
-  "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28TUM%20OR%20%22JKU%20Linz%22%20OR%20Profactor%20OR%20KIT%20OR%20%22RWTH%20",
-  "stand": "2026-12-13"
+  "ok": true,
+  "neu": 0,
+  "stand": "2026-12-14"
  },
  "The Robot Report": {
   "ok": true,
-  "neu": 0,
-  "stand": "2026-12-13"
+  "neu": 1,
+  "stand": "2026-12-14"
  },
  "TechCrunch Robotics": {
   "ok": true,
   "neu": 0,
-  "stand": "2026-12-13"
+  "stand": "2026-12-14"
  },
  "IEEE Spectrum Robotics": {
   "ok": true,
   "neu": 0,
-  "stand": "2026-12-13"
+  "stand": "2026-12-14"
  },
  "Start-up Finanzierungen Robotik/Physical AI": {
-  "ok": false,
-  "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28robotics%20OR%20%22physical%20AI%22%20OR%20%22industrial%20AI%22%29%20sta",
-  "stand": "2026-12-13"
+  "ok": true,
+  "neu": 0,
+  "stand": "2026-12-14"
  },
  "Start-ups DACH Automatisierung": {
-  "ok": false,
-  "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Startup%20Robotik%20Finanzierungsrunde%20Fertigung%20Deutschland%20OR%20%C3%",
-  "stand": "2026-12-13"
+  "ok": true,
+  "neu": 1,
+  "stand": "2026-12-14"
  },
  "McKinsey Operations": {
-  "ok": false,
-  "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Amckinsey.com%20%28manufacturing%20OR%20automation%20OR%20%22industria",
-  "stand": "2026-12-13"
+  "ok": true,
+  "neu": 0,
+  "stand": "2026-12-14"
  },
  "BCG Operations": {
-  "ok": false,
-  "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Abcg.com%20%28manufacturing%20OR%20automation%20OR%20robotics%20OR%20%",
-  "stand": "2026-12-13"
+  "ok": true,
+  "neu": 0,
+  "stand": "2026-12-14"
  },
  "Roland Berger Operations": {
-  "ok": false,
-  "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Arolandberger.com%20%28manufacturing%20OR%20automation%20OR%20robotics",
-  "stand": "2026-12-13"
+  "ok": true,
+  "neu": 0,
+  "stand": "2026-12-14"
  },
  "Deloitte und Accenture Smart Factory": {
-  "ok": false,
-  "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28Deloitte%20OR%20Accenture%29%20%28%22smart%20factory%22%20OR%20%22industr",
-  "stand": "2026-12-13"
+  "ok": true,
+  "neu": 0,
+  "stand": "2026-12-14"
  },
  "Porsche Consulting, MHP, UNITY": {
-  "ok": false,
-  "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28%22Porsche%20Consulting%22%20OR%20MHP%20OR%20%22UNITY%20AG%22%29%20%28Pro",
-  "stand": "2026-12-13"
+  "ok": true,
+  "neu": 0,
+  "stand": "2026-12-14"
  },
  "Maschinenverordnung und AI Act": {
-  "ok": false,
-  "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22Maschinenverordnung%22%20OR%20%222023/1230%22%20KI%20Maschinen%20when%3A7",
-  "stand": "2026-12-13"
+  "ok": true,
+  "neu": 4,
+  "stand": "2026-12-14"
  },
  "Förderungen Österreich": {
-  "ok": false,
-  "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28FFG%20OR%20%22aws%22%20OR%20%22Austria%20Wirtschaftsservice%22%29%20F%C3%",
-  "stand": "2026-12-13"
+  "ok": true,
+  "neu": 0,
+  "stand": "2026-12-14"
  },
  "Automatisierung Mittelstand DACH": {
-  "ok": false,
-  "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Mittelstand%20Automatisierung%20Robotik%20Fachkr%C3%A4ftemangel%20Fertigung%",
-  "stand": "2026-12-13"
+  "ok": true,
+  "neu": 0,
+  "stand": "2026-12-14"
  },
  "Industrie Oberösterreich und Bayern": {
-  "ok": false,
-  "fehler": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28Ober%C3%B6sterreich%20OR%20Bayern%29%20Fertigung%20Automatisierung%20Inve",
-  "stand": "2026-12-13"
+  "ok": true,
+  "neu": 0,
+  "stand": "2026-12-14"
  }
 }
