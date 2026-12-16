@@ -1,27 +1,27 @@
 {
  "arXiv Robotik in der Fertigung": {
   "ok": true,
-  "neu": 10,
+  "neu": 7,
   "stand": "2026-12-16"
  },
  "arXiv Industrial AI": {
   "ok": true,
-  "neu": 4,
+  "neu": 2,
   "stand": "2026-12-16"
  },
  "arXiv Robot Foundation Models": {
   "ok": true,
-  "neu": 23,
+  "neu": 13,
   "stand": "2026-12-16"
  },
  "Fraunhofer Robotik und Produktion": {
   "ok": true,
-  "neu": 16,
+  "neu": 2,
   "stand": "2026-12-16"
  },
  "Forschung DACH (TUM, JKU, Profactor, KIT)": {
   "ok": true,
-  "neu": 1,
+  "neu": 2,
   "stand": "2026-12-16"
  },
  "The Robot Report": {
@@ -31,12 +31,12 @@
  },
  "TechCrunch Robotics": {
   "ok": true,
-  "neu": 1,
+  "neu": 0,
   "stand": "2026-12-16"
  },
  "IEEE Spectrum Robotics": {
   "ok": true,
-  "neu": 2,
+  "neu": 1,
   "stand": "2026-12-16"
  },
  "Start-up Finanzierungen Robotik/Physical AI": {
@@ -61,7 +61,7 @@
  },
  "Roland Berger Operations": {
   "ok": true,
-  "neu": 1,
+  "neu": 0,
   "stand": "2026-12-16"
  },
  "Deloitte und Accenture Smart Factory": {
@@ -76,12 +76,12 @@
  },
  "Maschinenverordnung und AI Act": {
   "ok": true,
-  "neu": 0,
+  "neu": 2,
   "stand": "2026-12-16"
  },
  "Förderungen Österreich": {
   "ok": true,
-  "neu": 0,
+  "neu": 1,
   "stand": "2026-12-16"
  },
  "Automatisierung Mittelstand DACH": {
