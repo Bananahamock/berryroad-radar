@@ -1,97 +1,97 @@
 {
  "arXiv Robotik in der Fertigung": {
   "ok": true,
-  "neu": 14,
-  "stand": "2026-12-22"
+  "neu": 1,
+  "stand": "2026-12-23"
  },
  "arXiv Industrial AI": {
   "ok": true,
-  "neu": 3,
-  "stand": "2026-12-22"
+  "neu": 2,
+  "stand": "2026-12-23"
  },
  "arXiv Robot Foundation Models": {
   "ok": true,
-  "neu": 23,
-  "stand": "2026-12-22"
+  "neu": 11,
+  "stand": "2026-12-23"
  },
  "Fraunhofer Robotik und Produktion": {
   "ok": true,
-  "neu": 3,
-  "stand": "2026-12-22"
+  "neu": 2,
+  "stand": "2026-12-23"
  },
  "Forschung DACH (TUM, JKU, Profactor, KIT)": {
   "ok": true,
-  "neu": 0,
-  "stand": "2026-12-22"
+  "neu": 1,
+  "stand": "2026-12-23"
  },
  "The Robot Report": {
   "ok": false,
   "fehler": "403 Client Error: Forbidden for url: https://www.therobotreport.com/feed/",
-  "stand": "2026-12-22"
+  "stand": "2026-12-23"
  },
  "TechCrunch Robotics": {
   "ok": true,
   "neu": 0,
-  "stand": "2026-12-22"
+  "stand": "2026-12-23"
  },
  "IEEE Spectrum Robotics": {
   "ok": true,
-  "neu": 1,
-  "stand": "2026-12-22"
+  "neu": 0,
+  "stand": "2026-12-23"
  },
  "Start-up Finanzierungen Robotik/Physical AI": {
   "ok": true,
   "neu": 0,
-  "stand": "2026-12-22"
+  "stand": "2026-12-23"
  },
  "Start-ups DACH Automatisierung": {
   "ok": true,
-  "neu": 0,
-  "stand": "2026-12-22"
+  "neu": 1,
+  "stand": "2026-12-23"
  },
  "McKinsey Operations": {
   "ok": true,
   "neu": 0,
-  "stand": "2026-12-22"
+  "stand": "2026-12-23"
  },
  "BCG Operations": {
   "ok": true,
   "neu": 0,
-  "stand": "2026-12-22"
+  "stand": "2026-12-23"
  },
  "Roland Berger Operations": {
   "ok": true,
   "neu": 0,
-  "stand": "2026-12-22"
+  "stand": "2026-12-23"
  },
  "Deloitte und Accenture Smart Factory": {
   "ok": true,
   "neu": 1,
-  "stand": "2026-12-22"
+  "stand": "2026-12-23"
  },
  "Porsche Consulting, MHP, UNITY": {
   "ok": true,
-  "neu": 1,
-  "stand": "2026-12-22"
+  "neu": 0,
+  "stand": "2026-12-23"
  },
  "Maschinenverordnung und AI Act": {
   "ok": true,
-  "neu": 3,
-  "stand": "2026-12-22"
+  "neu": 1,
+  "stand": "2026-12-23"
  },
  "Förderungen Österreich": {
   "ok": true,
-  "neu": 1,
-  "stand": "2026-12-22"
+  "neu": 0,
+  "stand": "2026-12-23"
  },
  "Automatisierung Mittelstand DACH": {
   "ok": true,
   "neu": 0,
-  "stand": "2026-12-22"
+  "stand": "2026-12-23"
  },
  "Industrie Oberösterreich und Bayern": {
   "ok": true,
   "neu": 0,
-  "stand": "2026-12-22"
+  "stand": "2026-12-23"
  }
 }
